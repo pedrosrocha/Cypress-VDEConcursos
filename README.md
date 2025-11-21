@@ -28,6 +28,19 @@ Antes de começar, certifique-se de ter o seguinte instalado em sua máquina:
     npm install
     ```
 
+## Configuração
+
+Antes de executar os testes, você precisa configurar suas credenciais de usuário. Crie um arquivo chamado `cypress.env.json` na raiz do projeto e adicione seu nome de usuário e senha da seguinte maneira:
+
+```json
+{
+  "user_name": "seu-email@exemplo.com",
+  "user_password": "sua-senha"
+}
+```
+
+**Importante:** Não adicione o arquivo `cypress.env.json` ao controle de versão (git) por razões de segurança.
+
 ## Executando os testes
 
 Você pode executar os testes Cypress de duas maneiras:
